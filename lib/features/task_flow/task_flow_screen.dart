@@ -77,7 +77,7 @@ class _TaskFlowScreenState extends ConsumerState<TaskFlowScreen>
                     padding: const EdgeInsets.all(32),
                     decoration: BoxDecoration(
                       color: AppTheme.colors.card,
-                      borderRadius: BorderRadius.circular(16),
+                      borderRadius: BorderRadius.circular(12),
                       boxShadow: [
                         BoxShadow(
                           color: AppTheme.colors.shadow,
